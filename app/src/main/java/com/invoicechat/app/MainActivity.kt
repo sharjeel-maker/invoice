@@ -14,14 +14,14 @@ import com.invoicechat.app.ui.theme.InvoiceChatTheme
 class MainActivity : ComponentActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
-        super.onCreate()
+        super.onCreate(savedInstanceState)
 
         val app = application as InvoiceChatApp
         val db = app.database
         val repository = app.repository
 
         setContent {
-            val profile by repository.getBusinessProfile().collectAsState(initial = null)
+            val profile by repository.businessProfileFlow.collectAsState(initial = null)
 
             val accentColor = rememberAccentColor(profile?.accentColorHex)
 

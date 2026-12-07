@@ -13,12 +13,12 @@ class CatalogViewModel(
     private val repository: InvoiceRepository
 ) : ViewModel() {
 
-    val catalogItems: StateFlow<List<CatalogItemEntity>> = repository.getAllCatalogItems()
-        .stateIn(viewModelScope, SharingStarted.WhileSubsubscribed(5000), emptyList())
+    val catalogItems: StateFlow<List<CatalogItemEntity>> = repository.catalogItemsFlow
+        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), emptyList())
 
     fun saveCatalogItem(item: CatalogItemEntity, onSaved: () -> Unit) {
         viewModelScope.launch {
-            repository.insertCatalogItem(item)
+            repository.saveCatalogItem(item)
             onSaved()
         }
     }

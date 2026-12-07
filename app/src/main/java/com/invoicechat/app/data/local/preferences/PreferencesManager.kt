@@ -42,7 +42,7 @@ class PreferencesManager(private val context: Context) {
 
     suspend fun setAppPin(pin: String?) {
         context.dataStore.edit { prefs ->
-            if (pin.isNull_or_empty()) {
+            if (pin.isNullOrEmpty()) {
                 prefs.remove(KEY_APP_PIN)
                 prefs[KEY_PIN_ENABLED] = false
             } else {

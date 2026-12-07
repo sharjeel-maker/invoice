@@ -196,7 +196,6 @@ fun AddEditCatalogItemDialog(
     var description by remember { mutableStateOf(item?.description ?: "") }
     var unitPriceStr by remember { mutableStateOf(item?.unitPrice?.toString() ?: "0.0") }
     var category by remember { mutableStateOf(item?.category ?: "Services") }
-    var isTaxable by remember { mutableStateOf(item?.isTaxable ?: true) }
 
     AlertDialog(
         onDismissRequest = onDismiss,
@@ -225,14 +224,6 @@ fun AddEditCatalogItemDialog(
                     modifier = Modifier.fillMaxWidth(),
                     shape = RoundedCornerShape(10.dp)
                 )
-                Row(
-                    modifier = Modifier.fillMaxWidth(),
-                    horizontalArrangement = Arrangement.SpaceBetween,
-                    verticalAlignment = Alignment.CenterVertically
-                ) {
-                    Text("Taxable (5% VAT)", fontSize = 13.sp)
-                    Switch(checked = isTaxable, onCheckedChange = { isTaxable = it })
-                }
             }
         },
         confirmButton = {
@@ -244,8 +235,7 @@ fun AddEditCatalogItemDialog(
                             name = name,
                             description = description,
                             unitPrice = price,
-                            category = category,
-                            isTaxable = isTaxable
+                            category = category
                         )
                         onSave(entity)
                     }

@@ -16,7 +16,16 @@ class DashboardViewModel(
 ) : ViewModel() {
 
     val metrics: StateFlow<DashboardMetrics> = repository.getDashboardMetricsFlow()
-        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), DashboardMetrics())
+        .stateIn(
+            viewModelScope,
+            SharingStarted.WhileSubscribed(5000),
+            DashboardMetrics(
+                totalOutstanding = 0.0,
+                paidThisMonth = 0.0,
+                overdueTotal = 0.0,
+                pendingQuotesCount = 0
+            )
+        )
 
     val recentDocuments: StateFlow<List<DocumentWithDetails>> = repository.getRecentDocumentsFlow(5)
         .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), emptyList())
@@ -27,7 +36,9 @@ class DashboardViewModel(
     fun convertQuoteToInvoice(quoteId: Long, onConverted: (Long) -> Unit) {
         viewModelScope.launch {
             val newInvoiceId = repository.convertQuoteToInvoice(quoteId)
-            onConverted(newInvoiceId)
+            if (newInvoiceId != null) {
+                onConverted(newInvoiceId)
+            }
         }
     }
 }

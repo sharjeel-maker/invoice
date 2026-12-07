@@ -15,8 +15,8 @@ class InvoiceChatApp : Application() {
 
     override fun onCreate() {
         super.onCreate()
-        database = AppDatabase.getDatabase(this)
-        repository = InvoiceRepository(database, this)
+        database = AppDatabase.getInstance(this)
+        repository = InvoiceRepository(database)
 
         NotificationHelper.createNotificationChannel(this)
     }

@@ -65,8 +65,8 @@ fun ClientDetailScreen(
     var showEditDialog by remember { mutableStateOf(false) }
     val dateFormat = SimpleDateFormat("dd MMM yyyy", Locale.ENGLISH)
 
-    val totalInvoiced = documents.sumOf { it.document.grandTotal }
-    val totalPaid = documents.sumOf { it.document.paidAmount }
+    val totalInvoiced = documents.sumOf { it.grandTotal }
+    val totalPaid = 0.0
     val totalOutstanding = totalInvoiced - totalPaid
 
     Scaffold(
@@ -160,11 +160,11 @@ fun ClientDetailScreen(
                     )
                 }
             } else {
-                items(documents) { item ->
+                items(documents) { doc ->
                     Card(
                         modifier = Modifier
                             .fillMaxWidth()
-                            .clickable { onViewDoc(item.document.id) },
+                            .clickable { onViewDoc(doc.id) },
                         shape = RoundedCornerShape(12.dp),
                         colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface)
                     ) {
@@ -177,19 +177,19 @@ fun ClientDetailScreen(
                         ) {
                             Column {
                                 Row(verticalAlignment = Alignment.CenterVertically) {
-                                    Text(text = item.document.docNumber, fontWeight = FontWeight.Bold, fontSize = 14.sp)
+                                    Text(text = doc.docNumber, fontWeight = FontWeight.Bold, fontSize = 14.sp)
                                     Spacer(modifier = Modifier.width(8.dp))
-                                    StatusChip(status = item.document.status)
+                                    StatusChip(status = doc.status)
                                 }
                                 Spacer(modifier = Modifier.height(2.dp))
                                 Text(
-                                    text = "Date: ${dateFormat.format(Date(item.document.issueDate))}",
+                                    text = "Date: ${dateFormat.format(Date(doc.issueDate))}",
                                     fontSize = 11.sp,
                                     color = MaterialTheme.colorScheme.onSurfaceVariant
                                 )
                             }
                             Text(
-                                text = "${item.document.currency} ${String.format(Locale.ENGLISH, "%.2f", item.document.grandTotal)}",
+                                text = "${doc.currency} ${String.format(Locale.ENGLISH, "%.2f", doc.grandTotal)}",
                                 fontWeight = FontWeight.Bold,
                                 fontSize = 14.sp
                             )
