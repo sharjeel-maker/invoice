@@ -99,6 +99,6 @@ class DocumentPreviewViewModel(
         val prof = profile.value ?: return
         val file = generatedPdfFile ?: return
 
-        WhatsAppUtil.sharePdfViaWhatsApp(context, file, details, prof, customTemplateMessage)
+        WhatsAppUtil.sendDocumentOnWhatsApp(context, file, details, prof, customTemplateMessage)
     }
 }

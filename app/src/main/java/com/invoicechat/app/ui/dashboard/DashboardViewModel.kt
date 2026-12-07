@@ -16,13 +16,13 @@ class DashboardViewModel(
 ) : ViewModel() {
 
     val metrics: StateFlow<DashboardMetrics> = repository.getDashboardMetrics()
-        .stateIn(viewModelScope, SharingStarted.WhileSubsubscribed(5000), DashboardMetrics())
+        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), DashboardMetrics())
 
     val recentDocuments: StateFlow<List<DocumentWithDetails>> = repository.getRecentDocuments(5)
-        .stateIn(viewModelScope, SharingStarted.WhileSubsubscribed(5000), emptyList())
+        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), emptyList())
 
     val profile: StateFlow<BusinessProfileEntity?> = repository.getBusinessProfile()
-        .stateIn(viewModelScope, SharingStarted.WhileSubsubscribed(5000), null)
+        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), null)
 
     fun convertQuoteToInvoice(quoteId: Long, onConverted: (Long) -> Unit) {
         viewModelScope.launch {

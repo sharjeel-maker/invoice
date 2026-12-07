@@ -58,7 +58,7 @@ fun ClientListScreen(
 
     val filteredClients = clients.filter {
         it.name.contains(searchQuery, ignoreCase = true) ||
-                it.phone.contains(searchQuery) ||
+                it.whatsappNumber.contains(searchQuery) ||
                 it.trn.contains(searchQuery)
     }
 
@@ -124,7 +124,7 @@ fun ClientListScreen(
                             Column(modifier = Modifier.padding(14.dp)) {
                                 Text(text = client.name, fontWeight = FontWeight.Bold, fontSize = 16.sp)
                                 Spacer(modifier = Modifier.height(4.dp))
-                                if (client.whatsappNumber.isNotEmpty() || client.phone.isNotEmpty()) {
+                                if (client.whatsappNumber.isNotEmpty()) {
                                     Row(verticalAlignment = Alignment.CenterVertically) {
                                         Icon(
                                             imageVector = Icons.Default.Phone,
@@ -133,7 +133,7 @@ fun ClientListScreen(
                                             modifier = Modifier.padding(end = 6.dp)
                                         )
                                         Text(
-                                            text = client.whatsappNumber.ifEmpty { client.phone },
+                                            text = client.whatsappNumber,
                                             fontSize = 13.sp,
                                             color = MaterialTheme.colorScheme.onSurfaceVariant
                                         )
@@ -174,7 +174,6 @@ fun AddEditClientDialog(
     onSave: (ClientEntity) -> Unit
 ) {
     var name by remember { mutableStateOf(client?.name ?: "") }
-    var phone by remember { mutableStateOf(client?.phone ?: "") }
     var whatsapp by remember { mutableStateOf(client?.whatsappNumber ?: "") }
     var trn by remember { mutableStateOf(client?.trn ?: "") }
     var email by remember { mutableStateOf(client?.email ?: "") }
@@ -194,10 +193,7 @@ fun AddEditClientDialog(
                 )
                 OutlinedTextField(
                     value = whatsapp,
-                    onValueChange = {
-                        whatsapp = it
-                        if (phone.isEmpty()) phone = it
-                    },
+                    onValueChange = { whatsapp = it },
                     label = { Text("WhatsApp Number (+971...) *") },
                     placeholder = { Text("+971501234567") },
                     modifier = Modifier.fillMaxWidth(),
@@ -226,7 +222,6 @@ fun AddEditClientDialog(
                     if (name.isNotBlank()) {
                         val entity = (client ?: ClientEntity(name = name)).copy(
                             name = name,
-                            phone = phone,
                             whatsappNumber = whatsapp,
                             trn = trn,
                             email = email,

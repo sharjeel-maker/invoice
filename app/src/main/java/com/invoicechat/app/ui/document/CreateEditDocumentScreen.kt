@@ -89,8 +89,7 @@ fun CreateEditDocumentScreen(
     var showCatalogPicker by remember { mutableStateOf(false) }
 
     val subtotal = items.sumOf { (it.quantity * it.unitPrice) * (1 - it.discountPercent / 100.0) }
-    val taxableSubtotal = items.filter { it.isTaxable }.sumOf { (it.quantity * it.unitPrice) * (1 - it.discountPercent / 100.0) }
-    val vatAmount = if (isVatEnabled) taxableSubtotal * 0.05 else 0.0
+    val vatAmount = if (isVatEnabled) subtotal * 0.05 else 0.0
     val grandTotal = subtotal + vatAmount
 
     Scaffold(
@@ -253,7 +252,7 @@ fun CreateEditDocumentScreen(
                         IconButton(
                             onClick = {
                                 viewModel.addItem(
-                                    DocumentItemEntity(description = "Item / Service Description", quantity = 1.0, unitPrice = 0.0)
+                                    DocumentItemEntity(documentId = 0L, description = "Item / Service Description", quantity = 1.0, unitPrice = 0.0)
                                 )
                             }
                         ) {
@@ -402,7 +401,7 @@ fun CreateEditDocumentScreen(
 
                     Button(
                         onClick = {
-                            viewModel.saveDocument(DocStatus.UNPAID) { docId ->
+                            viewModel.saveDocument(DocStatus.SENT) { docId ->
                                 onSavedAndPreview(docId)
                             }
                         },
@@ -433,8 +432,4 @@ fun CreateEditDocumentScreen(
             )
         }
     }
-}
-
-private fun CreateDocumentViewModel.saveClientOnFly(client: com.invoicechat.app.data.local.entity.ClientEntity, onDone: (com.invoicechat.app.data.local.entity.ClientEntity) -> Unit) {
-    // Helper extension
 }

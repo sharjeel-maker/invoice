@@ -23,13 +23,12 @@ import com.invoicechat.app.ui.theme.StatusPending
 fun StatusChip(status: DocStatus, modifier: Modifier = Modifier) {
     val (bgColor, textColor) = when (status) {
         DocStatus.PAID -> StatusPaid.copy(alpha = 0.15f) to StatusPaid
-        DocStatus.PARTIAL -> StatusPending.copy(alpha = 0.15f) to StatusPending
-        DocStatus.UNPAID -> StatusPending.copy(alpha = 0.15f) to StatusPending
+        DocStatus.PARTIALLY_PAID -> StatusPending.copy(alpha = 0.15f) to StatusPending
         DocStatus.OVERDUE -> StatusOverdue.copy(alpha = 0.15f) to StatusOverdue
         DocStatus.DRAFT -> StatusDraft.copy(alpha = 0.15f) to StatusDraft
         DocStatus.SENT -> StatusAccepted.copy(alpha = 0.15f) to StatusAccepted
         DocStatus.ACCEPTED -> StatusAccepted.copy(alpha = 0.15f) to StatusAccepted
-        DocStatus.EXPIRED -> StatusOverdue.copy(alpha = 0.15f) to StatusOverdue
+        DocStatus.CANCELLED -> StatusOverdue.copy(alpha = 0.15f) to StatusOverdue
     }
 
     Box(

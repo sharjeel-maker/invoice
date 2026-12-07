@@ -21,14 +21,14 @@ class CreateDocumentViewModel(
     private val repository: InvoiceRepository
 ) : ViewModel() {
 
-    val clients: StateFlow<List<ClientEntity>> = repository.getAllClients()
-        .stateIn(viewModelScope, SharingStarted.WhileSubsubscribed(5000), emptyList())
+    val clients: StateFlow<List<ClientEntity>> = repository.allClientsFlow
+        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), emptyList())
 
-    val catalog: StateFlow<List<CatalogItemEntity>> = repository.getAllCatalogItems()
-        .stateIn(viewModelScope, SharingStarted.WhileSubsubscribed(5000), emptyList())
+    val catalog: StateFlow<List<CatalogItemEntity>> = repository.catalogItemsFlow
+        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), emptyList())
 
-    val profile: StateFlow<BusinessProfileEntity?> = repository.getBusinessProfile()
-        .stateIn(viewModelScope, SharingStarted.WhileSubsubscribed(5000), null)
+    val profile: StateFlow<BusinessProfileEntity?> = repository.businessProfileFlow
+        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), null)
 
     var docType = MutableStateFlow(DocType.INVOICE)
     var docNumber = MutableStateFlow("")
@@ -50,17 +50,17 @@ class CreateDocumentViewModel(
 
     fun init(docId: Long?, initialDocType: DocType) {
         viewModelScope.launch {
-            val prof = repository.getBusinessProfile().first()
+            val prof = repository.businessProfileFlow.first()
             if (prof != null) {
-                currency.value = prof.currencyDefault
-                isVatEnabled.value = prof.isVatEnabled
-                vatRate.value = prof.vatRateDefault
+                currency.value = prof.defaultCurrency
+                isVatEnabled.value = prof.vatEnabled
+                vatRate.value = prof.vatRatePercent
                 paymentTerms.value = prof.paymentTermsDefault
             }
 
             if (docId != null && docId > 0) {
                 editingDocId = docId
-                val details = repository.getDocumentById(docId).first()
+                val details = repository.getDocumentWithDetails(docId)
                 if (details != null) {
                     docType.value = details.document.docType
                     docNumber.value = details.document.docNumber
@@ -69,18 +69,18 @@ class CreateDocumentViewModel(
                     dueDate.value = details.document.dueDate
                     validUntil.value = details.document.validUntilDate ?: (details.document.dueDate + 7 * 24 * 3600 * 1000L)
                     currency.value = details.document.currency
-                    isVatEnabled.value = details.document.isVatEnabled
-                    vatRate.value = details.document.vatRate
+                    isVatEnabled.value = details.document.vatEnabled
+                    vatRate.value = details.document.vatRatePercent
                     documentDiscount.value = details.document.documentDiscountAmount
                     notes.value = details.document.notes
-                    paymentTerms.value = details.document.termsAndConditions
+                    paymentTerms.value = details.document.terms
                     items.value = details.items
                 }
             } else {
                 docType.value = initialDocType
-                docNumber.value = repository.generateAutoDocNumber(initialDocType)
+                docNumber.value = repository.generateNextDocNumber(initialDocType)
                 if (items.value.isEmpty()) {
-                    addItem(DocumentItemEntity(description = "Service / Product Item", quantity = 1.0, unitPrice = 0.0))
+                    addItem(DocumentItemEntity(documentId = 0L, description = "Service / Product Item", quantity = 1.0, unitPrice = 0.0))
                 }
             }
         }
@@ -90,7 +90,7 @@ class CreateDocumentViewModel(
         docType.value = type
         viewModelScope.launch {
             if (editingDocId == null) {
-                docNumber.value = repository.generateAutoDocNumber(type)
+                docNumber.value = repository.generateNextDocNumber(type)
             }
         }
     }
@@ -118,15 +118,15 @@ class CreateDocumentViewModel(
     fun addItemFromCatalog(catalogItem: CatalogItemEntity) {
         addItem(
             DocumentItemEntity(
+                documentId = 0L,
                 description = catalogItem.name + if (catalogItem.description.isNotEmpty()) " - ${catalogItem.description}" else "",
                 quantity = 1.0,
-                unitPrice = catalogItem.unitPrice,
-                isTaxable = catalogItem.isTaxable
+                unitPrice = catalogItem.unitPrice
             )
         )
     }
 
-    fun saveDocument(status: DocStatus = DocStatus.UNPAID, onSaved: (Long) -> Unit) {
+    fun saveDocument(status: DocStatus = DocStatus.DRAFT, onSaved: (Long) -> Unit) {
         viewModelScope.launch {
             val subtotal = items.value.sumOf { item ->
                 val lineTotal = item.quantity * item.unitPrice
@@ -139,13 +139,8 @@ class CreateDocumentViewModel(
                 documentDiscount.value
             }
 
-            val taxableSubtotal = items.value.filter { it.isTaxable }.sumOf { item ->
-                val lineTotal = item.quantity * item.unitPrice
-                lineTotal - (lineTotal * (item.discountPercent / 100.0))
-            }
-
             val vatAmt = if (isVatEnabled.value) {
-                (taxableSubtotal - discAmount.coerceAtMost(taxableSubtotal)) * (vatRate.value / 100.0)
+                (subtotal - discAmount.coerceAtMost(subtotal)) * (vatRate.value / 100.0)
             } else 0.0
 
             val grandTotal = (subtotal - discAmount) + vatAmt
@@ -158,20 +153,27 @@ class CreateDocumentViewModel(
                 issueDate = issueDate.value,
                 dueDate = dueDate.value,
                 validUntilDate = if (docType.value == DocType.QUOTE) validUntil.value else null,
-                status = if (status == DocStatus.UNPAID && docType.value == DocType.QUOTE) DocStatus.SENT else status,
+                status = if (status == DocStatus.DRAFT && docType.value == DocType.QUOTE) DocStatus.DRAFT else status,
                 currency = currency.value,
-                isVatEnabled = isVatEnabled.value,
-                vatRate = vatRate.value,
+                vatEnabled = isVatEnabled.value,
+                vatRatePercent = vatRate.value,
                 subtotal = subtotal,
                 vatAmount = vatAmt,
                 documentDiscountAmount = discAmount,
                 grandTotal = grandTotal,
                 notes = notes.value,
-                termsAndConditions = paymentTerms.value
+                terms = paymentTerms.value
             )
 
-            val docId = repository.insertOrUpdateDocument(doc, items.value)
+            val docId = repository.saveDocumentWithItems(doc, items.value)
             onSaved(docId)
+        }
+    }
+
+    fun saveClientOnFly(client: ClientEntity, onDone: (ClientEntity) -> Unit) {
+        viewModelScope.launch {
+            val id = repository.saveClient(client)
+            onDone(client.copy(id = id))
         }
     }
 }

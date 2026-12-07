@@ -134,13 +134,13 @@ fun DocumentPreviewScreen(
 
                             Text("Client: ${d.client?.name ?: "N/A"}", fontSize = 13.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
 
-                            if (d.document.paidAmount > 0) {
+                            if (d.totalPaid > 0) {
                                 Row(
                                     modifier = Modifier.fillMaxWidth(),
                                     horizontalArrangement = Arrangement.SpaceBetween
                                 ) {
-                                    Text("Paid: ${d.document.currency} ${d.document.paidAmount}", fontSize = 12.sp, color = StatusPaid)
-                                    Text("Balance: ${d.document.currency} ${d.document.grandTotal - d.document.paidAmount}", fontSize = 12.sp, color = StatusPending)
+                                    Text("Paid: ${d.document.currency} ${d.totalPaid}", fontSize = 12.sp, color = StatusPaid)
+                                    Text("Balance: ${d.document.currency} ${d.balanceDue}", fontSize = 12.sp, color = StatusPending)
                                 }
                             }
                         }
@@ -235,8 +235,8 @@ fun DocumentPreviewScreen(
         }
 
         if (showPaymentDialog && details != null) {
-            val remaining = details!!.document.grandTotal - details!!.document.paidAmount
-            var payAmountStr by remember { mutableStateOf(remaining.toString()) }
+            val d = details!!
+            var payAmountStr by remember { mutableStateOf(d.balanceDue.toString()) }
             var reference by remember { mutableStateOf("") }
 
             AlertDialog(
@@ -244,7 +244,7 @@ fun DocumentPreviewScreen(
                 title = { Text("Record Payment", fontWeight = FontWeight.Bold) },
                 text = {
                     Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                        Text("Remaining Balance: ${details!!.document.currency} $remaining", fontSize = 13.sp)
+                        Text("Remaining Balance: ${d.document.currency} ${d.balanceDue}", fontSize = 13.sp)
                         OutlinedTextField(
                             value = payAmountStr,
                             onValueChange = { payAmountStr = it },

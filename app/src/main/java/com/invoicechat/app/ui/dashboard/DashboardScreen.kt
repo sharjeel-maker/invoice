@@ -66,7 +66,7 @@ fun DashboardScreen(
     val recentDocs by viewModel.recentDocuments.collectAsState()
     val profile by viewModel.profile.collectAsState()
 
-    val currency = profile?.currencyDefault ?: "AED"
+    val currency = profile?.defaultCurrency ?: "AED"
     val dateFormat = SimpleDateFormat("dd MMM yyyy", Locale.ENGLISH)
 
     Scaffold(
@@ -146,13 +146,13 @@ fun DashboardScreen(
                         horizontalArrangement = Arrangement.spacedBy(10.dp)
                     ) {
                         AmountCard(
-                            title = "Total Invoiced",
-                            amountStr = "$currency ${String.format(Locale.ENGLISH, "%.2f", metrics.totalInvoiced)}",
+                            title = "Outstanding",
+                            amountStr = "$currency ${String.format(Locale.ENGLISH, "%.2f", metrics.totalOutstanding)}",
                             modifier = Modifier.weight(1f)
                         )
                         AmountCard(
-                            title = "Collected",
-                            amountStr = "$currency ${String.format(Locale.ENGLISH, "%.2f", metrics.totalCollected)}",
+                            title = "Collected (Month)",
+                            amountStr = "$currency ${String.format(Locale.ENGLISH, "%.2f", metrics.paidThisMonth)}",
                             containerColor = StatusPaid.copy(alpha = 0.15f),
                             contentColor = StatusPaid,
                             modifier = Modifier.weight(1f)
@@ -164,41 +164,19 @@ fun DashboardScreen(
                         horizontalArrangement = Arrangement.spacedBy(10.dp)
                     ) {
                         AmountCard(
-                            title = "Outstanding",
-                            amountStr = "$currency ${String.format(Locale.ENGLISH, "%.2f", metrics.totalOutstanding)}",
-                            containerColor = StatusPending.copy(alpha = 0.15f),
-                            contentColor = StatusPending,
-                            modifier = Modifier.weight(1f)
-                        )
-                        AmountCard(
                             title = "Overdue Amount",
-                            amountStr = "$currency ${String.format(Locale.ENGLISH, "%.2f", metrics.totalOverdue)}",
+                            amountStr = "$currency ${String.format(Locale.ENGLISH, "%.2f", metrics.overdueTotal)}",
                             containerColor = StatusOverdue.copy(alpha = 0.15f),
                             contentColor = StatusOverdue,
                             modifier = Modifier.weight(1f)
                         )
-                    }
-
-                    Card(
-                        shape = RoundedCornerShape(12.dp),
-                        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant),
-                        modifier = Modifier.fillMaxWidth()
-                    ) {
-                        Row(
-                            modifier = Modifier
-                                .fillMaxWidth()
-                                .padding(12.dp),
-                            horizontalArrangement = Arrangement.SpaceBetween,
-                            verticalAlignment = Alignment.CenterVertically
-                        ) {
-                            Text("Estimated VAT Collected (5%)", fontSize = 13.sp, fontWeight = FontWeight.Medium)
-                            Text(
-                                "$currency ${String.format(Locale.ENGLISH, "%.2f", metrics.vatCollected)}",
-                                fontSize = 14.sp,
-                                fontWeight = FontWeight.Bold,
-                                color = EmeraldPrimary
-                            )
-                        }
+                        AmountCard(
+                            title = "Pending Quotes",
+                            amountStr = "${metrics.pendingQuotesCount}",
+                            containerColor = StatusPending.copy(alpha = 0.15f),
+                            contentColor = StatusPending,
+                            modifier = Modifier.weight(1f)
+                        )
                     }
                 }
             }
