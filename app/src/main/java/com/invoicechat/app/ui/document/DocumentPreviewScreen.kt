@@ -236,7 +236,7 @@ fun DocumentPreviewScreen(
                                 }
                             }
 
-                            androidx.compose.material3.Divider(modifier = Modifier.padding(vertical = 4.dp))
+                            androidx.compose.material3.HorizontalDivider(modifier = Modifier.padding(vertical = 4.dp))
 
                             Row(
                                 modifier = Modifier.fillMaxWidth(),
