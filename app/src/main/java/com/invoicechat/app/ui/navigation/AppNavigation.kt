@@ -46,6 +46,7 @@ fun AppNavigation(
 
     val showBottomBar = currentRoute in listOf(
         Screen.Dashboard.route,
+        Screen.Documents.route,
         Screen.Clients.route,
         Screen.BusinessProfile.route,
         Screen.Settings.route
@@ -84,6 +85,19 @@ fun AppNavigation(
                     },
                     onOpenProfile = {
                         navController.navigate(Screen.BusinessProfile.route)
+                    }
+                )
+            }
+
+            composable(Screen.Documents.route) {
+                val vm = com.invoicechat.app.ui.document.DocumentListViewModel(repository)
+                com.invoicechat.app.ui.document.DocumentListScreen(
+                    viewModel = vm,
+                    onViewDoc = { docId ->
+                        navController.navigate(Screen.DocumentPreview.createRoute(docId))
+                    },
+                    onCreateDoc = { type ->
+                        navController.navigate(Screen.CreateEditDocument.createRoute(docType = type.name))
                     }
                 )
             }
