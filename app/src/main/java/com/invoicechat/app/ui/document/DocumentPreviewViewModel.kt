@@ -96,9 +96,13 @@ class DocumentPreviewViewModel(
 
     fun sendOnWhatsApp(context: Context, customTemplateMessage: String) {
         val details = documentDetails.value ?: return
-        val prof = profile.value ?: return
-        val file = generatedPdfFile ?: return
-
-        WhatsAppUtil.sendDocumentOnWhatsApp(context, file, details, prof, customTemplateMessage)
+        viewModelScope.launch {
+            val prof = profile.value ?: repository.getBusinessProfile()
+            val file = generatedPdfFile ?: withContext(Dispatchers.IO) {
+                PdfGenerator.generatePdf(context, details, prof)
+            }
+            generatedPdfFile = file
+            WhatsAppUtil.sendDocumentOnWhatsApp(context, file, details, prof, customTemplateMessage)
+        }
     }
 }

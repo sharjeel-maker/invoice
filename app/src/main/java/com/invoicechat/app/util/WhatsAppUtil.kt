@@ -76,7 +76,6 @@ object WhatsAppUtil {
         }
 
         if (cleanedPhone.isNotEmpty()) {
-            // Target WhatsApp specifically with phone JID or package
             val whatsappPackages = listOf("com.whatsapp", "com.whatsapp.w4b")
             var launched = false
 
@@ -90,11 +89,15 @@ object WhatsAppUtil {
                         setPackage(pkg)
                         addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
                     }
-                    context.startActivity(Intent.createChooser(targetIntent, "Send via WhatsApp"))
+
+                    // Grant URI permission to the target package explicitly
+                    context.grantUriPermission(pkg, pdfUri, Intent.FLAG_GRANT_READ_URI_PERMISSION)
+
+                    context.startActivity(targetIntent)
                     launched = true
                     break
                 } catch (e: Exception) {
-                    // Try next package or fallback
+                    // Package not installed or error launching
                 }
             }
 
@@ -105,13 +108,18 @@ object WhatsAppUtil {
                     val browserIntent = Intent(Intent.ACTION_VIEW, Uri.parse(webUrl))
                     context.startActivity(browserIntent)
                 } catch (e: Exception) {
-                    context.startActivity(Intent.createChooser(shareIntent, "Share Document"))
+                    val chooser = Intent.createChooser(shareIntent, "Share Document").apply {
+                        addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
+                    }
+                    context.startActivity(chooser)
                 }
             }
         } else {
-            // General share sheet fallback
             Toast.makeText(context, "No WhatsApp number saved. Opening Share sheet...", Toast.LENGTH_SHORT).show()
-            context.startActivity(Intent.createChooser(shareIntent, "Share Invoice PDF"))
+            val chooser = Intent.createChooser(shareIntent, "Share Invoice PDF").apply {
+                addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
+            }
+            context.startActivity(chooser)
         }
     }
 }
