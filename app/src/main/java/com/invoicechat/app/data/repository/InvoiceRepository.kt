@@ -211,6 +211,16 @@ class InvoiceRepository(private val db: AppDatabase) {
 
     suspend fun deleteDocument(document: DocumentEntity) = docDao.deleteDocument(document)
 
+    fun getDashboardMetricsFlow(): Flow<DashboardMetrics> = kotlinx.coroutines.flow.flow {
+        emit(getDashboardMetrics())
+    }
+
+    fun getRecentDocumentsFlow(limit: Int): Flow<List<DocumentWithDetails>> = kotlinx.coroutines.flow.flow {
+        val docs = docDao.getAllDocumentsList().take(limit)
+        val list = docs.mapNotNull { getDocumentWithDetails(it.id) }
+        emit(list)
+    }
+
     suspend fun getDashboardMetrics(): DashboardMetrics {
         val allDocs = docDao.getAllDocumentsList()
         val allPayments = paymentDao.getAllPaymentsList()
