@@ -35,14 +35,10 @@ class DocumentPreviewViewModel(
     val pdfPreviewBitmap = MutableStateFlow<Bitmap?>(null)
     var generatedPdfFile: File? = null
 
-    fun loadDocument(docId: Long, context: Context) {
+    fun loadDocument(docId: Long) {
         viewModelScope.launch {
             val details = repository.getDocumentWithDetails(docId)
-            val prof = repository.getBusinessProfile()
             documentDetails.value = details
-            if (details != null) {
-                generateAndRenderPdf(context, details, prof)
-            }
         }
     }
 

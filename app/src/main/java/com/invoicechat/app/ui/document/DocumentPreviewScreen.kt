@@ -72,7 +72,7 @@ fun DocumentPreviewScreen(
     val context = LocalContext.current
 
     LaunchedEffect(docId) {
-        viewModel.loadDocument(docId, context)
+        viewModel.loadDocument(docId)
     }
 
     val details by viewModel.documentDetails.collectAsState()
@@ -191,7 +191,7 @@ fun DocumentPreviewScreen(
                         OutlinedButton(
                             onClick = {
                                 viewModel.convertQuoteToInvoice { newId ->
-                                    viewModel.loadDocument(newId, context)
+                                    viewModel.loadDocument(newId)
                                 }
                             },
                             modifier = Modifier
@@ -206,33 +206,67 @@ fun DocumentPreviewScreen(
             }
 
             item {
-                Card(
-                    shape = RoundedCornerShape(16.dp),
-                    colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
-                    modifier = Modifier.fillMaxWidth()
-                ) {
-                    Box(
-                        modifier = Modifier
-                            .fillMaxWidth()
-                            .padding(12.dp),
-                        contentAlignment = Alignment.Center
+                details?.let { d ->
+                    Card(
+                        shape = RoundedCornerShape(16.dp),
+                        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
+                        modifier = Modifier.fillMaxWidth()
                     ) {
-                        if (previewBitmap != null) {
-                            Image(
-                                bitmap = previewBitmap!!.asImageBitmap(),
-                                contentDescription = "PDF Page Preview",
-                                modifier = Modifier
-                                    .fillMaxWidth()
-                                    .clip(RoundedCornerShape(8.dp))
-                            )
-                        } else {
-                            Column(
-                                horizontalAlignment = Alignment.CenterHorizontally,
-                                modifier = Modifier.padding(32.dp)
+                        Column(
+                            modifier = Modifier.padding(16.dp),
+                            verticalArrangement = Arrangement.spacedBy(12.dp)
+                        ) {
+                            Text("Document Summary & Items", fontWeight = FontWeight.Bold, fontSize = 16.sp)
+
+                            d.items.forEach { item ->
+                                Row(
+                                    modifier = Modifier.fillMaxWidth(),
+                                    horizontalArrangement = Arrangement.SpaceBetween,
+                                    verticalAlignment = Alignment.CenterVertically
+                                ) {
+                                    Column(modifier = Modifier.weight(1f)) {
+                                        Text(item.description, fontWeight = FontWeight.Medium, fontSize = 14.sp)
+                                        Text("${item.quantity} x ${d.document.currency} ${item.unitPrice}", fontSize = 12.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                                    }
+                                    Text(
+                                        "${d.document.currency} ${String.format(Locale.ENGLISH, "%.2f", item.lineTotal)}",
+                                        fontWeight = FontWeight.SemiBold,
+                                        fontSize = 14.sp
+                                    )
+                                }
+                            }
+
+                            androidx.compose.material3.Divider(modifier = Modifier.padding(vertical = 4.dp))
+
+                            Row(
+                                modifier = Modifier.fillMaxWidth(),
+                                horizontalArrangement = Arrangement.SpaceBetween
                             ) {
-                                CircularProgressIndicator(color = EmeraldPrimary)
-                                Spacer(modifier = Modifier.height(8.dp))
-                                Text("Rendering PDF Preview...", fontSize = 12.sp)
+                                Text("Subtotal", fontSize = 13.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                                Text("${d.document.currency} ${String.format(Locale.ENGLISH, "%.2f", d.document.subtotal)}", fontSize = 13.sp)
+                            }
+
+                            if (d.document.vatTotal > 0) {
+                                Row(
+                                    modifier = Modifier.fillMaxWidth(),
+                                    horizontalArrangement = Arrangement.SpaceBetween
+                                ) {
+                                    Text("VAT (5%)", fontSize = 13.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                                    Text("${d.document.currency} ${String.format(Locale.ENGLISH, "%.2f", d.document.vatTotal)}", fontSize = 13.sp)
+                                }
+                            }
+
+                            Row(
+                                modifier = Modifier.fillMaxWidth(),
+                                horizontalArrangement = Arrangement.SpaceBetween
+                            ) {
+                                Text("Total Amount", fontWeight = FontWeight.Bold, fontSize = 15.sp)
+                                Text(
+                                    "${d.document.currency} ${String.format(Locale.ENGLISH, "%.2f", d.document.grandTotal)}",
+                                    fontWeight = FontWeight.Bold,
+                                    fontSize = 15.sp,
+                                    color = EmeraldPrimary
+                                )
                             }
                         }
                     }
