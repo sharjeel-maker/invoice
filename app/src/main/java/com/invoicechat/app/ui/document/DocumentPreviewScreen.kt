@@ -161,7 +161,20 @@ fun DocumentPreviewScreen(
                         shape = RoundedCornerShape(12.dp),
                         colors = ButtonDefaults.buttonColors(containerColor = Color(0xFF25D366))
                     ) {
-                        Text("Send WhatsApp", fontWeight = FontWeight.Bold, color = Color.White)
+                        Text("WhatsApp", fontWeight = FontWeight.Bold, color = Color.White)
+                    }
+
+                    Button(
+                        onClick = { viewModel.shareDocument(context) },
+                        modifier = Modifier
+                            .weight(1f)
+                            .height(50.dp),
+                        shape = RoundedCornerShape(12.dp),
+                        colors = ButtonDefaults.buttonColors(containerColor = EmeraldPrimary)
+                    ) {
+                        Icon(imageVector = Icons.Default.Share, contentDescription = null, tint = Color.White)
+                        Spacer(modifier = Modifier.width(4.dp))
+                        Text("Share PDF", fontWeight = FontWeight.Bold, color = Color.White)
                     }
 
                     if (details?.document?.docType == DocType.INVOICE) {
@@ -173,11 +186,9 @@ fun DocumentPreviewScreen(
                             shape = RoundedCornerShape(12.dp)
                         ) {
                             Icon(imageVector = Icons.Default.Payment, contentDescription = null)
-                            Spacer(modifier = Modifier.width(4.dp))
-                            Text("Record Payment")
                         }
                     } else if (details?.document?.docType == DocType.QUOTE) {
-                        Button(
+                        OutlinedButton(
                             onClick = {
                                 viewModel.convertQuoteToInvoice { newId ->
                                     viewModel.loadDocument(newId, context)
@@ -186,12 +197,9 @@ fun DocumentPreviewScreen(
                             modifier = Modifier
                                 .weight(1f)
                                 .height(50.dp),
-                            shape = RoundedCornerShape(12.dp),
-                            colors = ButtonDefaults.buttonColors(containerColor = EmeraldPrimary)
+                            shape = RoundedCornerShape(12.dp)
                         ) {
                             Icon(imageVector = Icons.Default.SwapHoriz, contentDescription = null)
-                            Spacer(modifier = Modifier.width(4.dp))
-                            Text("To Invoice")
                         }
                     }
                 }

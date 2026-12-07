@@ -47,18 +47,22 @@ class DocumentPreviewViewModel(
     }
 
     suspend fun generateAndRenderPdf(context: Context, details: DocumentWithDetails, prof: BusinessProfileEntity) = withContext(Dispatchers.IO) {
-        val pdfFile = PdfGenerator.generatePdf(context, details, prof)
-        generatedPdfFile = pdfFile
-
         try {
+            val pdfFile = PdfGenerator.generatePdf(context, details, prof)
+            generatedPdfFile = pdfFile
+
             val input = ParcelFileDescriptor.open(pdfFile, ParcelFileDescriptor.MODE_READ_ONLY)
             val renderer = PdfRenderer(input)
             if (renderer.pageCount > 0) {
                 val page = renderer.openPage(0)
-                val bitmap = Bitmap.createBitmap(page.width * 2, page.height * 2, Bitmap.Config.ARGB_8888)
+                // Downscale render size for instant preview rendering without lag/OOM
+                val renderWidth = (page.width * 1.5f).toInt()
+                val renderHeight = (page.height * 1.5f).toInt()
+                val bitmap = Bitmap.createBitmap(renderWidth, renderHeight, Bitmap.Config.ARGB_8888)
                 page.render(bitmap, null, null, PdfRenderer.Page.RENDER_MODE_FOR_DISPLAY)
                 page.close()
                 renderer.close()
+                input.close()
                 pdfPreviewBitmap.value = bitmap
             }
         } catch (e: Exception) {
@@ -103,6 +107,36 @@ class DocumentPreviewViewModel(
             }
             generatedPdfFile = file
             WhatsAppUtil.sendDocumentOnWhatsApp(context, file, details, prof, customTemplateMessage)
+        }
+    }
+
+    fun shareDocument(context: Context) {
+        val details = documentDetails.value ?: return
+        viewModelScope.launch {
+            val prof = profile.value ?: repository.getBusinessProfile()
+            val file = generatedPdfFile ?: withContext(Dispatchers.IO) {
+                PdfGenerator.generatePdf(context, details, prof)
+            }
+            generatedPdfFile = file
+
+            try {
+                val authority = "com.invoicechat.app.fileprovider"
+                val pdfUri = androidx.core.content.FileProvider.getUriForFile(context, authority, file)
+
+                val shareIntent = android.content.Intent(android.content.Intent.ACTION_SEND).apply {
+                    type = "application/pdf"
+                    putExtra(android.content.Intent.EXTRA_STREAM, pdfUri)
+                    putExtra(android.content.Intent.EXTRA_SUBJECT, "${details.document.docNumber} - ${prof.name}")
+                    putExtra(android.content.Intent.EXTRA_TEXT, "Please find attached ${details.document.docNumber}.")
+                    addFlags(android.content.Intent.FLAG_GRANT_READ_URI_PERMISSION)
+                }
+                val chooser = android.content.Intent.createChooser(shareIntent, "Share Document via...").apply {
+                    addFlags(android.content.Intent.FLAG_GRANT_READ_URI_PERMISSION)
+                }
+                context.startActivity(chooser)
+            } catch (e: Exception) {
+                e.printStackTrace()
+            }
         }
     }
 }
