@@ -247,13 +247,13 @@ fun DocumentPreviewScreen(
                                 Text("${d.document.currency} ${String.format(Locale.ENGLISH, "%.2f", d.document.subtotal)}", fontSize = 13.sp)
                             }
 
-                            if (d.document.vatTotal > 0) {
+                            if (d.document.vatAmount > 0) {
                                 Row(
                                     modifier = Modifier.fillMaxWidth(),
                                     horizontalArrangement = Arrangement.SpaceBetween
                                 ) {
-                                    Text("VAT (5%)", fontSize = 13.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
-                                    Text("${d.document.currency} ${String.format(Locale.ENGLISH, "%.2f", d.document.vatTotal)}", fontSize = 13.sp)
+                                    Text("VAT (${d.document.vatRatePercent.toInt()}%)", fontSize = 13.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                                    Text("${d.document.currency} ${String.format(Locale.ENGLISH, "%.2f", d.document.vatAmount)}", fontSize = 13.sp)
                                 }
                             }
 

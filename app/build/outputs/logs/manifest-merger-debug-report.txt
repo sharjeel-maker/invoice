@@ -1,9 +1,9 @@
 -- Merging decision tree log ---
 manifest
-ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:2:1-44:12
-INJECTED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:2:1-44:12
-INJECTED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:2:1-44:12
-INJECTED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:2:1-44:12
+ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:2:1-57:12
+INJECTED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:2:1-57:12
+INJECTED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:2:1-57:12
+INJECTED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:2:1-57:12
 MERGED from [androidx.work:work-runtime-ktx:2.9.0] /Users/sharjeelashraf/.gradle/caches/transforms-4/71862432dabe213391ad4e3659ade3da/transformed/work-runtime-ktx-2.9.0/AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.work:work-runtime:2.9.0] /Users/sharjeelashraf/.gradle/caches/transforms-4/18671fff7e9724e2cce804609ce902da/transformed/work-runtime-2.9.0/AndroidManifest.xml:17:1-145:12
 MERGED from [androidx.biometric:biometric-ktx:1.2.0-alpha05] /Users/sharjeelashraf/.gradle/caches/transforms-4/0df31d780d23ddbe7dee29d1ffec4b5f/transformed/biometric-ktx-1.2.0-alpha05/AndroidManifest.xml:2:1-7:12
@@ -22,24 +22,24 @@ MERGED from [androidx.appcompat:appcompat:1.6.1] /Users/sharjeelashraf/.gradle/c
 MERGED from [androidx.fragment:fragment:1.3.6] /Users/sharjeelashraf/.gradle/caches/transforms-4/e778d987078e8f667013052e8568d653/transformed/fragment-1.3.6/AndroidManifest.xml:17:1-24:12
 MERGED from [androidx.activity:activity:1.8.2] /Users/sharjeelashraf/.gradle/caches/transforms-4/2ec75aeb3e206359b7391797abfc0c62/transformed/activity-1.8.2/AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.activity:activity-ktx:1.8.2] /Users/sharjeelashraf/.gradle/caches/transforms-4/fb0f09807a313c43b75718315c88c18b/transformed/activity-ktx-1.8.2/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.compose.material3:material3-android:1.2.0] /Users/sharjeelashraf/.gradle/caches/transforms-4/145326e641a18202d5d7b3b838044b41/transformed/material3-release/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.compose.material:material-android:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/aad195b7ea28774d41ecf14acd4c4104/transformed/material-release/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.compose.material:material-icons-core-android:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/8ec390081d935780d567e3fba0deea5a/transformed/material-icons-core-release/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.compose.material:material-icons-extended-android:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/e4bdab9ef02cc11da53d7693e6b01e84/transformed/material-icons-extended-release/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.compose.material:material-ripple-android:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/b4c9531d2044753390e4226b0533c640/transformed/material-ripple-release/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.compose.animation:animation-core-android:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/4a9532e9372909f165c79c9ee947a01f/transformed/animation-core-release/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.compose.animation:animation-android:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/8beb3708f268c492c09f100e5e0891df/transformed/animation-release/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.compose.foundation:foundation-layout-android:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/cec47e02c78937d2f45d2f0644c524c8/transformed/foundation-layout-release/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.compose.foundation:foundation-android:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/31656191c96029c1d27fb1daeec006b5/transformed/foundation-release/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.compose.ui:ui-tooling-data-android:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/58e9b0f4cd1189a638116ab916f8291b/transformed/ui-tooling-data-release/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.compose.ui:ui-unit-android:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/d397eba768fe06e901dccb351ff8a554/transformed/ui-unit-release/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.compose.ui:ui-geometry-android:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/0e5ae89c644bb707e6b199419e1d1ce7/transformed/ui-geometry-release/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.compose.ui:ui-util-android:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/80f86625c47eb7b6ba21e4645a62f64a/transformed/ui-util-release/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.compose.ui:ui-text-android:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/b4a4fc1accef541decbd46a13aa5cf68/transformed/ui-text-release/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/e072e7a1969b3feec304c1bdcce7058f/transformed/ui-tooling-preview-release/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.compose.ui:ui-graphics-android:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/cc5111b46cd491917c4213c806d14374/transformed/ui-graphics-release/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.compose.ui:ui-test-manifest:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/f15d393d120c98ccae6346ec4fa4acb3/transformed/ui-test-manifest-1.6.1/AndroidManifest.xml:17:1-28:12
-MERGED from [androidx.compose.ui:ui-tooling-android:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/ca1db9cb93900b216e27dc6cb64e8787/transformed/ui-tooling-release/AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.compose.material3:material3-android:1.2.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/cccfd1bda0d31a21ca1272a33a258e45/transformed/material3-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.material:material-android:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/8d05ed806039201ce2bbb8d6bd2b7318/transformed/material-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-core-android:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/c47f3f5c95e53ef956fe83bc24f2efcc/transformed/material-icons-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-extended-android:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/416abb50a70e2ed497b087edede1dacf/transformed/material-icons-extended-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-ripple-android:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/a746ee1dd45b5b9f0056f91161d974da/transformed/material-ripple-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-core-android:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/ab1cc403bb64e61c2b0de8a0e7673843/transformed/animation-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/bfb242d0686e753b9631e10cfb0af6d1/transformed/animation-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/d4f7496e2f0efb273623223a16ff319d/transformed/foundation-layout-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-android:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/0f2cc76895b8bad0d684b6f3d8983396/transformed/foundation-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/3aede62d478e7a1a22e466e9a7177251/transformed/ui-tooling-data-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/94cc96e484cad78f1ff6a2a326f29cbd/transformed/ui-unit-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/97297f8b36a8ae6a93d27d98e0f560c5/transformed/ui-geometry-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-util-android:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/61b62f0591aa8f0953490bb820e39bf5/transformed/ui-util-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-text-android:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/8201cdc0f4b78ececda1df8e288ef2c0/transformed/ui-text-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/f5651c057f1ef9596d82222e6072130f/transformed/ui-tooling-preview-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/dee88b078f1d379d9d830795349900e8/transformed/ui-graphics-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-test-manifest:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/ca4ad452720710b765c40808d644c93a/transformed/ui-test-manifest-1.6.7/AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.compose.ui:ui-tooling-android:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/08b1be099015a6d09935b7d1dff55310/transformed/ui-tooling-release/AndroidManifest.xml:17:1-28:12
 MERGED from [androidx.activity:activity-compose:1.8.2] /Users/sharjeelashraf/.gradle/caches/transforms-4/750a61cbef9bcd28c64301f71edb797d/transformed/activity-compose-1.8.2/AndroidManifest.xml:2:1-7:12
 MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /Users/sharjeelashraf/.gradle/caches/transforms-4/edc0cdf15975ed3c4fc0364237334e59/transformed/emoji2-views-helper-1.3.0/AndroidManifest.xml:2:1-7:12
 MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/sharjeelashraf/.gradle/caches/transforms-4/c8247e874c1dc55253f265f83a796637/transformed/emoji2-1.3.0/AndroidManifest.xml:17:1-35:12
@@ -58,7 +58,7 @@ MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] /Users/sharjeelashraf/.
 MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] /Users/sharjeelashraf/.gradle/caches/transforms-4/1a11a6fbe0b54102a2df7a8abba952de/transformed/lifecycle-runtime-ktx-2.7.0/AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose:2.7.0] /Users/sharjeelashraf/.gradle/caches/transforms-4/7733fe3ed514322166266be0e3c7f182/transformed/lifecycle-viewmodel-compose-2.7.0/AndroidManifest.xml:2:1-7:12
 MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] /Users/sharjeelashraf/.gradle/caches/transforms-4/79a011329245f71b29a04cd95fbb3da3/transformed/accompanist-drawablepainter-0.32.0/AndroidManifest.xml:17:1-23:12
-MERGED from [androidx.compose.ui:ui-android:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/0117536d0b37feeba975058753cb5093/transformed/ui-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-android:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/57e4a1f4470026e62c014590559d1a80/transformed/ui-release/AndroidManifest.xml:2:1-7:12
 MERGED from [androidx.autofill:autofill:1.0.0] /Users/sharjeelashraf/.gradle/caches/transforms-4/f33d373534a29a228d0ad2a91ac53564/transformed/autofill-1.0.0/AndroidManifest.xml:17:1-24:12
 MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/sharjeelashraf/.gradle/caches/transforms-4/166b90cd43f10f769252e56589d1f641/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
 MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/sharjeelashraf/.gradle/caches/transforms-4/0b6a392993247c8b39d3269d21302855/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
@@ -74,8 +74,8 @@ MERGED from [androidx.datastore:datastore-preferences:1.0.0] /Users/sharjeelashr
 MERGED from [androidx.sqlite:sqlite-framework:2.4.0] /Users/sharjeelashraf/.gradle/caches/transforms-4/a40b75d70ffd411d816b6b9a4f28eb29/transformed/sqlite-framework-2.4.0/AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.sqlite:sqlite:2.4.0] /Users/sharjeelashraf/.gradle/caches/transforms-4/8aec9234309b32705a816e44c3408d4d/transformed/sqlite-2.4.0/AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.datastore:datastore:1.0.0] /Users/sharjeelashraf/.gradle/caches/transforms-4/02fe942e278a769a9b58099bfd11c6a0/transformed/datastore-1.0.0/AndroidManifest.xml:17:1-24:12
-MERGED from [androidx.compose.runtime:runtime-saveable-android:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/5f7b47e1ca651bdc0b561b150229f7ef/transformed/runtime-saveable-release/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.compose.runtime:runtime-android:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/f53aad6ec5545ac046a69275a2d87fa6/transformed/runtime-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/9c11cbc9d1e558543f334bdc5993bdc9/transformed/runtime-saveable-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-android:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/0b187c920bc1eb62ddcf9792f94275d6/transformed/runtime-release/AndroidManifest.xml:2:1-7:12
 MERGED from [androidx.annotation:annotation-experimental:1.4.0] /Users/sharjeelashraf/.gradle/caches/transforms-4/92718178d6e6ff1a34142214887e76f5/transformed/annotation-experimental-1.4.0/AndroidManifest.xml:2:1-7:12
 MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/b90f9f9d779ab0e56b6d901c07c1e845/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
 MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/sharjeelashraf/.gradle/caches/transforms-4/f0327e15d302860661518dd0ab0cf67d/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
@@ -117,15 +117,43 @@ MERGED from [androidx.biometric:biometric:1.2.0-alpha05] /Users/sharjeelashraf/.
 MERGED from [androidx.biometric:biometric:1.2.0-alpha05] /Users/sharjeelashraf/.gradle/caches/transforms-4/fb47d8ff89f7658fcae3b96c077ef559/transformed/biometric-1.2.0-alpha05/AndroidManifest.xml:22:5-72
 	android:name
 		ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:8:22-69
+queries
+ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:10:5-21:15
+package#com.whatsapp
+ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:11:9-48
+	android:name
+		ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:11:18-45
+package#com.whatsapp.w4b
+ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:12:9-52
+	android:name
+		ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:12:18-49
+intent#action:name:android.intent.action.SEND+data:mimeType:application/pdf
+ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:13:9-16:18
+action#android.intent.action.SEND
+ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:14:13-65
+	android:name
+		ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:14:21-62
+data
+ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:15:13-56
+	android:scheme
+		ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:19:19-41
+	android:mimeType
+		ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:15:19-53
+intent#action:name:android.intent.action.VIEW+data:scheme:https
+ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:17:9-20:18
+action#android.intent.action.VIEW
+ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:18:13-65
+	android:name
+		ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:18:21-62
 application
-ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:10:5-42:19
-INJECTED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:10:5-42:19
+ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:23:5-55:19
+INJECTED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:23:5-55:19
 MERGED from [androidx.work:work-runtime:2.9.0] /Users/sharjeelashraf/.gradle/caches/transforms-4/18671fff7e9724e2cce804609ce902da/transformed/work-runtime-2.9.0/AndroidManifest.xml:28:5-143:19
 MERGED from [androidx.work:work-runtime:2.9.0] /Users/sharjeelashraf/.gradle/caches/transforms-4/18671fff7e9724e2cce804609ce902da/transformed/work-runtime-2.9.0/AndroidManifest.xml:28:5-143:19
-MERGED from [androidx.compose.ui:ui-test-manifest:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/f15d393d120c98ccae6346ec4fa4acb3/transformed/ui-test-manifest-1.6.1/AndroidManifest.xml:22:5-26:19
-MERGED from [androidx.compose.ui:ui-test-manifest:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/f15d393d120c98ccae6346ec4fa4acb3/transformed/ui-test-manifest-1.6.1/AndroidManifest.xml:22:5-26:19
-MERGED from [androidx.compose.ui:ui-tooling-android:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/ca1db9cb93900b216e27dc6cb64e8787/transformed/ui-tooling-release/AndroidManifest.xml:22:5-26:19
-MERGED from [androidx.compose.ui:ui-tooling-android:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/ca1db9cb93900b216e27dc6cb64e8787/transformed/ui-tooling-release/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-test-manifest:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/ca4ad452720710b765c40808d644c93a/transformed/ui-test-manifest-1.6.7/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-test-manifest:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/ca4ad452720710b765c40808d644c93a/transformed/ui-test-manifest-1.6.7/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/08b1be099015a6d09935b7d1dff55310/transformed/ui-tooling-release/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/08b1be099015a6d09935b7d1dff55310/transformed/ui-tooling-release/AndroidManifest.xml:22:5-26:19
 MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/sharjeelashraf/.gradle/caches/transforms-4/c8247e874c1dc55253f265f83a796637/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
 MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/sharjeelashraf/.gradle/caches/transforms-4/c8247e874c1dc55253f265f83a796637/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
 MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/sharjeelashraf/.gradle/caches/transforms-4/1b376d92ce90a858909c971d8bbf0085/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:23:5-33:19
@@ -145,59 +173,59 @@ MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/sharjeelashraf/.grad
 	android:appComponentFactory
 		ADDED from [androidx.core:core:1.12.0] /Users/sharjeelashraf/.gradle/caches/transforms-4/34fb9029c44b3c341401deaf1e78e5d0/transformed/core-1.12.0/AndroidManifest.xml:28:18-86
 	android:supportsRtl
-		ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:18:9-35
+		ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:31:9-35
 	android:label
-		ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:16:9-41
+		ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:29:9-41
 	android:fullBackupContent
-		ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:14:9-54
+		ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:27:9-54
 	android:roundIcon
-		ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:17:9-48
+		ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:30:9-48
 	android:icon
-		ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:15:9-43
+		ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:28:9-43
 	android:allowBackup
-		ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:12:9-35
+		ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:25:9-35
 	android:theme
-		ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:19:9-49
+		ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:32:9-49
 	android:dataExtractionRules
-		ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:13:9-65
+		ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:26:9-65
 	android:name
-		ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:11:9-39
+		ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:24:9-39
 activity#com.invoicechat.app.MainActivity
-ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:21:9-30:20
+ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:34:9-43:20
 	android:windowSoftInputMode
-		ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:24:13-55
+		ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:37:13-55
 	android:exported
-		ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:23:13-36
+		ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:36:13-36
 	android:theme
-		ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:25:13-53
+		ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:38:13-53
 	android:name
-		ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:22:13-41
+		ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:35:13-41
 intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
-ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:26:13-29:29
+ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:39:13-42:29
 action#android.intent.action.MAIN
-ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:27:17-69
+ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:40:17-69
 	android:name
-		ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:27:25-66
+		ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:40:25-66
 category#android.intent.category.LAUNCHER
-ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:28:17-77
+ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:41:17-77
 	android:name
-		ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:28:27-74
+		ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:41:27-74
 provider#androidx.core.content.FileProvider
-ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:32:9-40:20
+ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:45:9-53:20
 	android:grantUriPermissions
-		ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:36:13-47
+		ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:49:13-47
 	android:authorities
-		ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:34:13-67
+		ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:47:13-67
 	android:exported
-		ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:35:13-37
+		ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:48:13-37
 	android:name
-		ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:33:13-62
+		ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:46:13-62
 meta-data#android.support.FILE_PROVIDER_PATHS
-ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:37:13-39:54
+ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:50:13-52:54
 	android:resource
-		ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:39:17-51
+		ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:52:17-51
 	android:name
-		ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:38:17-67
+		ADDED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml:51:17-67
 uses-sdk
 INJECTED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
 INJECTED from /Users/sharjeelashraf/.gemini/antigravity/scratch/InvoiceChat/app/src/main/AndroidManifest.xml
@@ -238,42 +266,42 @@ MERGED from [androidx.activity:activity:1.8.2] /Users/sharjeelashraf/.gradle/cac
 MERGED from [androidx.activity:activity:1.8.2] /Users/sharjeelashraf/.gradle/caches/transforms-4/2ec75aeb3e206359b7391797abfc0c62/transformed/activity-1.8.2/AndroidManifest.xml:20:5-44
 MERGED from [androidx.activity:activity-ktx:1.8.2] /Users/sharjeelashraf/.gradle/caches/transforms-4/fb0f09807a313c43b75718315c88c18b/transformed/activity-ktx-1.8.2/AndroidManifest.xml:5:5-44
 MERGED from [androidx.activity:activity-ktx:1.8.2] /Users/sharjeelashraf/.gradle/caches/transforms-4/fb0f09807a313c43b75718315c88c18b/transformed/activity-ktx-1.8.2/AndroidManifest.xml:5:5-44
-MERGED from [androidx.compose.material3:material3-android:1.2.0] /Users/sharjeelashraf/.gradle/caches/transforms-4/145326e641a18202d5d7b3b838044b41/transformed/material3-release/AndroidManifest.xml:20:5-44
-MERGED from [androidx.compose.material3:material3-android:1.2.0] /Users/sharjeelashraf/.gradle/caches/transforms-4/145326e641a18202d5d7b3b838044b41/transformed/material3-release/AndroidManifest.xml:20:5-44
-MERGED from [androidx.compose.material:material-android:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/aad195b7ea28774d41ecf14acd4c4104/transformed/material-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.compose.material:material-android:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/aad195b7ea28774d41ecf14acd4c4104/transformed/material-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.compose.material:material-icons-core-android:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/8ec390081d935780d567e3fba0deea5a/transformed/material-icons-core-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.compose.material:material-icons-core-android:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/8ec390081d935780d567e3fba0deea5a/transformed/material-icons-core-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.compose.material:material-icons-extended-android:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/e4bdab9ef02cc11da53d7693e6b01e84/transformed/material-icons-extended-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.compose.material:material-icons-extended-android:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/e4bdab9ef02cc11da53d7693e6b01e84/transformed/material-icons-extended-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.compose.material:material-ripple-android:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/b4c9531d2044753390e4226b0533c640/transformed/material-ripple-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.compose.material:material-ripple-android:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/b4c9531d2044753390e4226b0533c640/transformed/material-ripple-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.compose.animation:animation-core-android:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/4a9532e9372909f165c79c9ee947a01f/transformed/animation-core-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.compose.animation:animation-core-android:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/4a9532e9372909f165c79c9ee947a01f/transformed/animation-core-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.compose.animation:animation-android:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/8beb3708f268c492c09f100e5e0891df/transformed/animation-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.compose.animation:animation-android:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/8beb3708f268c492c09f100e5e0891df/transformed/animation-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.compose.foundation:foundation-layout-android:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/cec47e02c78937d2f45d2f0644c524c8/transformed/foundation-layout-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.compose.foundation:foundation-layout-android:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/cec47e02c78937d2f45d2f0644c524c8/transformed/foundation-layout-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.compose.foundation:foundation-android:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/31656191c96029c1d27fb1daeec006b5/transformed/foundation-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.compose.foundation:foundation-android:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/31656191c96029c1d27fb1daeec006b5/transformed/foundation-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.compose.ui:ui-tooling-data-android:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/58e9b0f4cd1189a638116ab916f8291b/transformed/ui-tooling-data-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.compose.ui:ui-tooling-data-android:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/58e9b0f4cd1189a638116ab916f8291b/transformed/ui-tooling-data-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.compose.ui:ui-unit-android:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/d397eba768fe06e901dccb351ff8a554/transformed/ui-unit-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.compose.ui:ui-unit-android:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/d397eba768fe06e901dccb351ff8a554/transformed/ui-unit-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.compose.ui:ui-geometry-android:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/0e5ae89c644bb707e6b199419e1d1ce7/transformed/ui-geometry-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.compose.ui:ui-geometry-android:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/0e5ae89c644bb707e6b199419e1d1ce7/transformed/ui-geometry-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.compose.ui:ui-util-android:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/80f86625c47eb7b6ba21e4645a62f64a/transformed/ui-util-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.compose.ui:ui-util-android:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/80f86625c47eb7b6ba21e4645a62f64a/transformed/ui-util-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.compose.ui:ui-text-android:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/b4a4fc1accef541decbd46a13aa5cf68/transformed/ui-text-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.compose.ui:ui-text-android:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/b4a4fc1accef541decbd46a13aa5cf68/transformed/ui-text-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/e072e7a1969b3feec304c1bdcce7058f/transformed/ui-tooling-preview-release/AndroidManifest.xml:20:5-44
-MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/e072e7a1969b3feec304c1bdcce7058f/transformed/ui-tooling-preview-release/AndroidManifest.xml:20:5-44
-MERGED from [androidx.compose.ui:ui-graphics-android:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/cc5111b46cd491917c4213c806d14374/transformed/ui-graphics-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.compose.ui:ui-graphics-android:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/cc5111b46cd491917c4213c806d14374/transformed/ui-graphics-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.compose.ui:ui-test-manifest:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/f15d393d120c98ccae6346ec4fa4acb3/transformed/ui-test-manifest-1.6.1/AndroidManifest.xml:20:5-44
-MERGED from [androidx.compose.ui:ui-test-manifest:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/f15d393d120c98ccae6346ec4fa4acb3/transformed/ui-test-manifest-1.6.1/AndroidManifest.xml:20:5-44
-MERGED from [androidx.compose.ui:ui-tooling-android:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/ca1db9cb93900b216e27dc6cb64e8787/transformed/ui-tooling-release/AndroidManifest.xml:20:5-44
-MERGED from [androidx.compose.ui:ui-tooling-android:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/ca1db9cb93900b216e27dc6cb64e8787/transformed/ui-tooling-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.2.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/cccfd1bda0d31a21ca1272a33a258e45/transformed/material3-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.2.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/cccfd1bda0d31a21ca1272a33a258e45/transformed/material3-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material:material-android:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/8d05ed806039201ce2bbb8d6bd2b7318/transformed/material-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-android:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/8d05ed806039201ce2bbb8d6bd2b7318/transformed/material-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/c47f3f5c95e53ef956fe83bc24f2efcc/transformed/material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/c47f3f5c95e53ef956fe83bc24f2efcc/transformed/material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/416abb50a70e2ed497b087edede1dacf/transformed/material-icons-extended-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/416abb50a70e2ed497b087edede1dacf/transformed/material-icons-extended-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/a746ee1dd45b5b9f0056f91161d974da/transformed/material-ripple-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/a746ee1dd45b5b9f0056f91161d974da/transformed/material-ripple-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/ab1cc403bb64e61c2b0de8a0e7673843/transformed/animation-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/ab1cc403bb64e61c2b0de8a0e7673843/transformed/animation-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/bfb242d0686e753b9631e10cfb0af6d1/transformed/animation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/bfb242d0686e753b9631e10cfb0af6d1/transformed/animation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/d4f7496e2f0efb273623223a16ff319d/transformed/foundation-layout-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/d4f7496e2f0efb273623223a16ff319d/transformed/foundation-layout-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/0f2cc76895b8bad0d684b6f3d8983396/transformed/foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/0f2cc76895b8bad0d684b6f3d8983396/transformed/foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/3aede62d478e7a1a22e466e9a7177251/transformed/ui-tooling-data-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/3aede62d478e7a1a22e466e9a7177251/transformed/ui-tooling-data-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/94cc96e484cad78f1ff6a2a326f29cbd/transformed/ui-unit-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/94cc96e484cad78f1ff6a2a326f29cbd/transformed/ui-unit-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/97297f8b36a8ae6a93d27d98e0f560c5/transformed/ui-geometry-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/97297f8b36a8ae6a93d27d98e0f560c5/transformed/ui-geometry-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/61b62f0591aa8f0953490bb820e39bf5/transformed/ui-util-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/61b62f0591aa8f0953490bb820e39bf5/transformed/ui-util-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/8201cdc0f4b78ececda1df8e288ef2c0/transformed/ui-text-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/8201cdc0f4b78ececda1df8e288ef2c0/transformed/ui-text-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/f5651c057f1ef9596d82222e6072130f/transformed/ui-tooling-preview-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/f5651c057f1ef9596d82222e6072130f/transformed/ui-tooling-preview-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/dee88b078f1d379d9d830795349900e8/transformed/ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/dee88b078f1d379d9d830795349900e8/transformed/ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/ca4ad452720710b765c40808d644c93a/transformed/ui-test-manifest-1.6.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/ca4ad452720710b765c40808d644c93a/transformed/ui-test-manifest-1.6.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/08b1be099015a6d09935b7d1dff55310/transformed/ui-tooling-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/08b1be099015a6d09935b7d1dff55310/transformed/ui-tooling-release/AndroidManifest.xml:20:5-44
 MERGED from [androidx.activity:activity-compose:1.8.2] /Users/sharjeelashraf/.gradle/caches/transforms-4/750a61cbef9bcd28c64301f71edb797d/transformed/activity-compose-1.8.2/AndroidManifest.xml:5:5-44
 MERGED from [androidx.activity:activity-compose:1.8.2] /Users/sharjeelashraf/.gradle/caches/transforms-4/750a61cbef9bcd28c64301f71edb797d/transformed/activity-compose-1.8.2/AndroidManifest.xml:5:5-44
 MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /Users/sharjeelashraf/.gradle/caches/transforms-4/edc0cdf15975ed3c4fc0364237334e59/transformed/emoji2-views-helper-1.3.0/AndroidManifest.xml:5:5-44
@@ -310,8 +338,8 @@ MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose:2.7.0] /Users/sharje
 MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose:2.7.0] /Users/sharjeelashraf/.gradle/caches/transforms-4/7733fe3ed514322166266be0e3c7f182/transformed/lifecycle-viewmodel-compose-2.7.0/AndroidManifest.xml:5:5-44
 MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] /Users/sharjeelashraf/.gradle/caches/transforms-4/79a011329245f71b29a04cd95fbb3da3/transformed/accompanist-drawablepainter-0.32.0/AndroidManifest.xml:21:5-44
 MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] /Users/sharjeelashraf/.gradle/caches/transforms-4/79a011329245f71b29a04cd95fbb3da3/transformed/accompanist-drawablepainter-0.32.0/AndroidManifest.xml:21:5-44
-MERGED from [androidx.compose.ui:ui-android:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/0117536d0b37feeba975058753cb5093/transformed/ui-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.compose.ui:ui-android:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/0117536d0b37feeba975058753cb5093/transformed/ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/57e4a1f4470026e62c014590559d1a80/transformed/ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/57e4a1f4470026e62c014590559d1a80/transformed/ui-release/AndroidManifest.xml:5:5-44
 MERGED from [androidx.autofill:autofill:1.0.0] /Users/sharjeelashraf/.gradle/caches/transforms-4/f33d373534a29a228d0ad2a91ac53564/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
 MERGED from [androidx.autofill:autofill:1.0.0] /Users/sharjeelashraf/.gradle/caches/transforms-4/f33d373534a29a228d0ad2a91ac53564/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
 MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/sharjeelashraf/.gradle/caches/transforms-4/166b90cd43f10f769252e56589d1f641/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
@@ -342,10 +370,10 @@ MERGED from [androidx.sqlite:sqlite:2.4.0] /Users/sharjeelashraf/.gradle/caches/
 MERGED from [androidx.sqlite:sqlite:2.4.0] /Users/sharjeelashraf/.gradle/caches/transforms-4/8aec9234309b32705a816e44c3408d4d/transformed/sqlite-2.4.0/AndroidManifest.xml:20:5-44
 MERGED from [androidx.datastore:datastore:1.0.0] /Users/sharjeelashraf/.gradle/caches/transforms-4/02fe942e278a769a9b58099bfd11c6a0/transformed/datastore-1.0.0/AndroidManifest.xml:20:5-22:41
 MERGED from [androidx.datastore:datastore:1.0.0] /Users/sharjeelashraf/.gradle/caches/transforms-4/02fe942e278a769a9b58099bfd11c6a0/transformed/datastore-1.0.0/AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.compose.runtime:runtime-saveable-android:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/5f7b47e1ca651bdc0b561b150229f7ef/transformed/runtime-saveable-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.compose.runtime:runtime-saveable-android:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/5f7b47e1ca651bdc0b561b150229f7ef/transformed/runtime-saveable-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.compose.runtime:runtime-android:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/f53aad6ec5545ac046a69275a2d87fa6/transformed/runtime-release/AndroidManifest.xml:5:5-44
-MERGED from [androidx.compose.runtime:runtime-android:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/f53aad6ec5545ac046a69275a2d87fa6/transformed/runtime-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/9c11cbc9d1e558543f334bdc5993bdc9/transformed/runtime-saveable-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/9c11cbc9d1e558543f334bdc5993bdc9/transformed/runtime-saveable-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/0b187c920bc1eb62ddcf9792f94275d6/transformed/runtime-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/0b187c920bc1eb62ddcf9792f94275d6/transformed/runtime-release/AndroidManifest.xml:5:5-44
 MERGED from [androidx.annotation:annotation-experimental:1.4.0] /Users/sharjeelashraf/.gradle/caches/transforms-4/92718178d6e6ff1a34142214887e76f5/transformed/annotation-experimental-1.4.0/AndroidManifest.xml:5:5-44
 MERGED from [androidx.annotation:annotation-experimental:1.4.0] /Users/sharjeelashraf/.gradle/caches/transforms-4/92718178d6e6ff1a34142214887e76f5/transformed/annotation-experimental-1.4.0/AndroidManifest.xml:5:5-44
 MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/b90f9f9d779ab0e56b6d901c07c1e845/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
@@ -615,17 +643,17 @@ ADDED from [androidx.biometric:biometric:1.2.0-alpha05] /Users/sharjeelashraf/.g
 	android:name
 		ADDED from [androidx.biometric:biometric:1.2.0-alpha05] /Users/sharjeelashraf/.gradle/caches/transforms-4/fb47d8ff89f7658fcae3b96c077ef559/transformed/biometric-1.2.0-alpha05/AndroidManifest.xml:25:22-71
 activity#androidx.activity.ComponentActivity
-ADDED from [androidx.compose.ui:ui-test-manifest:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/f15d393d120c98ccae6346ec4fa4acb3/transformed/ui-test-manifest-1.6.1/AndroidManifest.xml:23:9-25:39
+ADDED from [androidx.compose.ui:ui-test-manifest:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/ca4ad452720710b765c40808d644c93a/transformed/ui-test-manifest-1.6.7/AndroidManifest.xml:23:9-25:39
 	android:exported
-		ADDED from [androidx.compose.ui:ui-test-manifest:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/f15d393d120c98ccae6346ec4fa4acb3/transformed/ui-test-manifest-1.6.1/AndroidManifest.xml:25:13-36
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/ca4ad452720710b765c40808d644c93a/transformed/ui-test-manifest-1.6.7/AndroidManifest.xml:25:13-36
 	android:name
-		ADDED from [androidx.compose.ui:ui-test-manifest:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/f15d393d120c98ccae6346ec4fa4acb3/transformed/ui-test-manifest-1.6.1/AndroidManifest.xml:24:13-63
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/ca4ad452720710b765c40808d644c93a/transformed/ui-test-manifest-1.6.7/AndroidManifest.xml:24:13-63
 activity#androidx.compose.ui.tooling.PreviewActivity
-ADDED from [androidx.compose.ui:ui-tooling-android:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/ca1db9cb93900b216e27dc6cb64e8787/transformed/ui-tooling-release/AndroidManifest.xml:23:9-25:39
+ADDED from [androidx.compose.ui:ui-tooling-android:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/08b1be099015a6d09935b7d1dff55310/transformed/ui-tooling-release/AndroidManifest.xml:23:9-25:39
 	android:exported
-		ADDED from [androidx.compose.ui:ui-tooling-android:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/ca1db9cb93900b216e27dc6cb64e8787/transformed/ui-tooling-release/AndroidManifest.xml:25:13-36
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/08b1be099015a6d09935b7d1dff55310/transformed/ui-tooling-release/AndroidManifest.xml:25:13-36
 	android:name
-		ADDED from [androidx.compose.ui:ui-tooling-android:1.6.1] /Users/sharjeelashraf/.gradle/caches/transforms-4/ca1db9cb93900b216e27dc6cb64e8787/transformed/ui-tooling-release/AndroidManifest.xml:24:13-71
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.6.7] /Users/sharjeelashraf/.gradle/caches/transforms-4/08b1be099015a6d09935b7d1dff55310/transformed/ui-tooling-release/AndroidManifest.xml:24:13-71
 meta-data#androidx.emoji2.text.EmojiCompatInitializer
 ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/sharjeelashraf/.gradle/caches/transforms-4/c8247e874c1dc55253f265f83a796637/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
 	android:value
